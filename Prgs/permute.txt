@@ -1,0 +1,7 @@
+Permutation
+https://www.geeksforgeeks.org/print-all-permutations-of-a-string-with-duplicates-allowed-in-input-string/
+https://www.geeksforgeeks.org/distinct-permutations-string-set-2/
+https://www.geeksforgeeks.org/heaps-algorithm-for-generating-permutations/
+https://www.geeksforgeeks.org/write-a-c-program-to-print-all-permutations-of-a-given-string/98
+a[5]={1,2,3,4,5};
+a[i] *(a+i)
